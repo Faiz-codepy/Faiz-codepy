@@ -86,7 +86,7 @@ I am with a core mission to bridge the gap between human-centered design and dig
 <div align="center">
 
 ```
-$ echo "Design is not just what it looks like and feels like. Design is how it works."
+"Design is not just what it looks like and feels like. Design is how it works."
 // Hello Business World!! 🌏
 ```
 
