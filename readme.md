@@ -43,20 +43,44 @@ I am with a core mission to bridge the gap between human-centered design and dig
 
 ### `// tech stack`
 
+### 🛠️ Tech Stack & Tools
 
-**Design & Prototyping**
+#### 💻 Web Development & Database
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![PHP](https://img.shields.io/badge/PHP_OOP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
-![Figma](https://img.shields.io/badge/Figma-1a1a2e?style=flat-square&logo=figma&logoColor=F24E1E)
-![UI/UX](https://img.shields.io/badge/UI_UX_Design-1a1a2e?style=flat-square&logo=googlechrome&logoColor=white)
+#### 🎨 UI/UX, Animation & Design Libraries
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![GSAP](https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=black)
+![Framer Motion](https://img.shields.io/badge/Motion.dev-0055FF?style=for-the-badge&logo=framer&logoColor=white)
+![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-000000?style=for-the-badge&logo=shadcnui&logoColor=white)
+![Aceternity UI](https://img.shields.io/badge/Aceternity_UI-111111?style=for-the-badge&logo=react&logoColor=0066FF)
+![Magic UI](https://img.shields.io/badge/Magic_UI-0A101D?style=for-the-badge&logo=sparkles&logoColor=00D2FF)
+![React Bits](https://img.shields.io/badge/React_Bits-1B365D?style=for-the-badge&logo=react&logoColor=white)
+![Animate UI](https://img.shields.io/badge/Animate_UI-0066FF?style=for-the-badge&logo=framer&logoColor=white)
+![Lightswind](https://img.shields.io/badge/Lightswind-0A101D?style=for-the-badge&logo=tailwindcss&logoColor=00D2FF)
 
-**Languages**
+#### 🎬 Creative Media & Video Production
+![Adobe Lightroom](https://img.shields.io/badge/Lightroom-31A8FF?style=for-the-badge&logo=adobelightroom&logoColor=white)
+![Adobe Premiere Pro](https://img.shields.io/badge/Premiere_Pro-9999FF?style=for-the-badge&logo=adobepremierepro&logoColor=white)
+![CapCut](https://img.shields.io/badge/CapCut-000000?style=for-the-badge&logo=capcut&logoColor=white)
+![Alight Motion](https://img.shields.io/badge/Alight_Motion-0A101D?style=for-the-badge&logoColor=00D2FF)
+![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
 
-![JavaScript](https://img.shields.io/badge/JavaScript-1a1a2e?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![Python](https://img.shields.io/badge/Python-1a1a2e?style=flat-square&logo=python&logoColor=3776AB)
-
-**Frontend**
-
-![HTML5](https://img.shields.io/badge/HTML5-1a1a2e?style=flat-square&logo=html5&logoColor=E34F26)
+#### 📊 Data, AI & Information Systems
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Microsoft Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Cisco Packet Tracer](https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
+![Bizagi](https://img.shields.io/badge/Bizagi_BPMN-336699?style=for-the-badge&logoColor=white)
 
 ---
 
