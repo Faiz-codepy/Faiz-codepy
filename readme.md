@@ -20,7 +20,7 @@
 goal:       [Techpreneur / Digital Business Owner]
 currently:  [Mastering UI/UX Design, Product Strategy, User Research]
 exploring:  [Figma, Design Systems, Design Thinking, Business Models]
-roots:      [3+ Years of Visual Identity & Creative Leadership]
+roots:      [Experience on Visual Identity & Creative Leadership]
 mindset:    [Good design is good business. Solving user problems to drive scale.]
 ```
 
